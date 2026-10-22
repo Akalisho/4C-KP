@@ -49,7 +49,7 @@ namespace VocabularyFlashcardsMauiApp
         public string Polish { get; set; } = string.Empty;
     }
 
-    public partial class MainPage : ContentPage
+    public partial class MainPage
     {
         private readonly ObservableCollection<Flashcard> _flashcards = new()
         {
